@@ -1,5 +1,12 @@
 # My VIM configuration
 
+## Prerequisites
+
+- Vim >= 9.0
+- curl
+- bash
+- ripgrep (optional)
+
 ## Get started
 
 1. Install Vim
